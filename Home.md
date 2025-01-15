@@ -8,10 +8,27 @@
 - [languagetool](https://languagetool.org/):
   [coc-ltex](https://www.npmjs.com/package/coc-ltex)
 
+## Markdown
+
+- [markdownlint-cli](https://github.com/igorshubovych/markdownlint-cli):
+  [coc-markdownlint](https://github.com/fannheyward/coc-markdownlint)
+
 ## LaTeX
 
 - [latexindent](https://github.com/cmhughes/latexindent.pl):
   [coc-texlab](https://github.com/fannheyward/coc-texlab)
+
+## Typst
+
+- [typstyle](https://github.com/Enter-tainer/typstyle),
+  [typstfmt](https://github.com/astrale-sharp/typstfmt):
+  [tinymist](https://github.com/Myriad-Dreamin/tinymist)
+
+## Bash
+
+- [shellcheck](https://github.com/koalaman/shellcheck),
+  [shfmt](https://github.com/patrickvane/shfmt):
+  [coc-sh](https://github.com/josa42/coc-sh)
 
 ## Perl
 
@@ -20,23 +37,12 @@
   [PerlNavigator](https://github.com/bscan/PerlNavigator),
   [coc-perl](https://github.com/perl-ide/coc-perl)
 
-## Bash
-
-- [shellcheck](https://github.com/koalaman/shellcheck),
-  [shfmt](https://github.com/patrickvane/shfmt):
-  [coc-sh](https://github.com/josa42/coc-sh)
-
 ## Vim script
 
 - [vint](https://github.com/Vimjas/vint):
   [vim-language-server](https://github.com/iamcco/vim-language-server),
   [coc-vimlsp](https://github.com/iamcco/coc-vimlsp).
   wait [this PR](https://github.com/iamcco/vim-language-server/pull/99)
-
-## Markdown
-
-- [markdownlint-cli](https://github.com/igorshubovych/markdownlint-cli):
-  [coc-markdownlint](https://github.com/fannheyward/coc-markdownlint)
 
 ## Javascript
 
@@ -57,11 +63,12 @@
 - [py-doq](https://github.com/heavenshell/py-doq):
   [coc-pydocstring](https://github.com/yaegassy/coc-pydocstring)
 
-## Typst
+## Ruby
 
-- [typstyle](https://github.com/Enter-tainer/typstyle),
-  [typstfmt](https://github.com/astrale-sharp/typstfmt):
-  [tinymist](https://github.com/Myriad-Dreamin/tinymist)
+- [rubocop](https://rubygems.org/gems/rubocop):
+  [ruby-lsp](https://github.com/Shopify/ruby-lsp),
+  [solargraph](https://github.com/castwide/solargraph),
+  [coc-solargraph](https://github.com/neoclide/coc-solargraph)
 
 ## C/C++/... 
 
@@ -74,13 +81,6 @@
 - [nixfmt](https://github.com/NixOS/nixfmt):
   [nixd](https://github.com/nix-community/nixd),
   [coc-nix](https://www.npmjs.com/package/coc-nix)
-
-## Ruby
-
-- [rubocop](https://rubygems.org/gems/rubocop):
-  [ruby-lsp](https://github.com/Shopify/ruby-lsp),
-  [solargraph](https://github.com/castwide/solargraph),
-  [coc-solargraph](https://github.com/neoclide/coc-solargraph)
 
 ## CMake language
 
