@@ -6,6 +6,7 @@
 - [write-good](https://github.com/btford/write-good):
   [write-good-linter](https://www.npmjs.com/package/write-good-linter)
 - [languagetool](https://languagetool.org/):
+  [ltex](https://github.com/valentjn/ltex-ls),
   [coc-ltex](https://www.npmjs.com/package/coc-ltex)
 
 ## Markdown
