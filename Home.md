@@ -96,5 +96,8 @@
 - `muon analyze`, `muon fmt`:
   [mesonlsp](https://github.com/JCWasmx86/mesonlsp),
   [coc-meson](https://www.npmjs.com/package/coc-meson)
+
+## Bitbake language
+
 - [oelint-adv](https://github.com/priv-kweihmann/oelint-adv):
   [bitbake-language-server](https://github.com/Freed-Wu/bitbake-language-server)
